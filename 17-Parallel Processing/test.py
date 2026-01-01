@@ -11,7 +11,7 @@ def find_pi(n):
     for i in range(0,n):
         x=random()
         y=random()
-        if (x*x+y*y)**(0.5)<=1:  # if i falls inside the circle
+        if x*x + y*y <= 1:  # if i falls inside the circle
             inside+=1
 
     pi=4*inside/n
